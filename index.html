@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dineo ❤️</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: linear-gradient(to bottom, #ffe6f0, #fff);
+    text-align: center;
+    color: #b03060;
+    overflow-x: hidden;
+  }
+
+  h1 {
+    margin-top: 30px;
+    font-size: 2.2em;
+  }
+
+  .big-question {
+    font-size: 3em;
+    font-weight: 300;
+    margin: 20px 0;
+  }
+
+  button {
+    background: #ff7eb9;
+    border: none;
+    padding: 12px 26px;
+    margin: 10px;
+    border-radius: 30px;
+    color: white;
+    font-size: 1em;
+    cursor: pointer;
+  }
+
+  button:hover {
+    opacity: 0.85;
+  }
+
+  .card {
+    background: rgba(255,255,255,0.8);
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 25px;
+    max-width: 450px;
+    box-shadow: 0 15px 30px rgba(176,48,96,0.2);
+  }
+
+  .poetic {
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  .soulmate {
+    margin-top: 15px;
+    font-weight: bold;
+  }
+
+  .question-box {
+    margin: 25px auto;
+  }
+
+  .heart {
+    position: fixed;
+    bottom: -20px;
+    animation: floatUp 8s linear infinite;
+    font-size: 22px;
+  }
+
+  @keyframes floatUp {
+    from { transform: translateY(0); opacity: 1; }
+    to { transform: translateY(-120vh); opacity: 0; }
+  }
+</style>
+</head>
+
+<body>
+
+<h1>For Dineo ❤️</h1>
+
+<div class="big-question">
+  Will you be my Valentine?
+</div>
+
+<button>Yes 💖</button>
+<button>No 🤍</button>
+
+<div class="card poetic">
+  This isn’t just a question asked for a day,<br>
+  It’s a feeling I’ve carried quietly for a long time.<br>
+  This is written for you because loving you feels natural,<br>
+  like something my heart chose before I even understood it.
+</div>
+
+<div class="soulmate">
+  You are the only one I love — and the one my soul keeps choosing.
+</div>
+
+<!-- FIVE ROMANTIC QUESTIONS -->
+
+<div class="card question-box">
+  Do you feel safe being yourself with me?
+</div>
+
+<div class="card question-box">
+  When you smile at me, do you feel warmth too?
+</div>
+
+<div class="card question-box">
+  Can you feel how genuine my intentions are with you?
+</div>
+
+<div class="card question-box">
+  Do you believe I choose you with honesty and care?
+</div>
+
+<div class="card question-box">
+  Would you let me keep loving you, gently and truly?
+</div>
+
+<!-- SURPRISE POEM -->
+
+<div class="card poetic">
+  I love the way you understand me without asking,<br>
+  the way your presence quiets parts of me I couldn’t explain.<br><br>
+
+  You don’t try to change me — you complement me,<br>
+  like a missing piece I didn’t know I was searching for.<br><br>
+
+  You listen beyond my words,<br>
+  and somehow always hear my heart.<br><br>
+
+  Loving you feels steady, not loud.<br>
+  Certain, not rushed.<br>
+  And in a world that moves too fast,<br>
+  you feel like the place I want to stay.
+</div>
+
+<div class="soulmate">
+  You are special to me because you see me,  
+  you understand me,  
+  and you love me in ways that feel real.
+</div>
+
+<div class="card poetic">
+  “Some people feel like destiny —  
+  not because they were promised,  
+  but because the heart never looks elsewhere.”
+</div>
+
+<script>
+  setInterval(() => {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerText = Math.random() > 0.5 ? "❤️" : "🦋";
+    heart.style.left = Math.random() * 100 + "vw";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 8000);
+  }, 600);
+</script>
+
+</body>
+</html>
